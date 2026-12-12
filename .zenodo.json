@@ -1,0 +1,25 @@
+{
+  "title": "Poseidon2 ZK-STARK Zero-NOT Boolean Circuits (M31, KoalaBear, BabyBear, Goldilocks \u2014 22 Circuits, Exhaustive 2^31 S-Box Proofs)",
+  "upload_type": "software",
+  "description": "Twenty-two verified zero-NOT {AND, XOR, XNOR} Boolean circuits for Poseidon2 S-boxes (x^d), M_4 MDS matrices, and 4-word external round cores across Mersenne-31 (M31), KoalaBear, BabyBear, and Goldilocks. Highlights: m31_sbox5 (min_and: 4,032 AND; min_ad: 4,582 AND / AD=40), koalabear_sbox3 (min_and: 3,381 AND; min_ad: 5,846 AND / AD=45), babybear_sbox7 (min_and: 6,942 AND; min_ad: 13,497 AND / AD=74), goldilocks_sbox7 (min_and: 19,236 AND; min_ad: 34,680 AND / AD=67), and M_4 MDS layers at AD=10/13/13/14. All 6 31-bit S-boxes are exhaustively proven over all p field elements (12,582,912,002 evaluations, 0 errors) via the bundled C/OpenMP verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Poseidon2",
+    "ZK-STARK",
+    "Mersenne-31",
+    "KoalaBear",
+    "BabyBear",
+    "Goldilocks",
+    "S-box",
+    "MDS matrix",
+    "Boolean circuits",
+    "AND-depth",
+    "exhaustive verification"
+  ]
+}

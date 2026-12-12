@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified Poseidon2 ZK-STARK Boolean circuits, please cite this repository."
+title: "Poseidon2 ZK-STARK Zero-NOT Boolean Circuits (M31, KoalaBear, BabyBear, Goldilocks)"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/poseidon2-zk-stark-boolean-circuits"
